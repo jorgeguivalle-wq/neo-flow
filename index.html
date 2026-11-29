@@ -501,7 +501,15 @@
             <strong>Regras</strong>
             <small>Adicione regras de atendimento.</small>
           </button>
-
+          
+ <button type="button" class="tp-config-card"
+        data-lala-open-catalogo-kits>
+  <span class="tp-config-emoji">🛍️</span>
+  <strong>Catálogo comercial de kits</strong>
+  <small>Cadastre kits, preços, fotos e itens para a Lalá oferecer.</small>
+  <span class="tp-config-seta">→</span>
+</button>
+          
           <button type="button" class="tp-config-card"
                   data-treino="personalidade">
             <span class="tp-config-emoji">💗</span>
@@ -560,6 +568,120 @@
 
         </div>
 
+        <!-- CATÁLOGO COMERCIAL DA LALÁ -->
+<section id="tp-lala-catalogo-kits" class="lala-catalogo-admin" hidden>
+
+  <button type="button" id="lala-kits-voltar" class="tp-btn-voltar">
+    ← Voltar aos treinamentos
+  </button>
+
+  <div class="lala-kits-intro">
+    <div>
+      <h3>🛍️ Catálogo comercial da Lalá</h3>
+      <p>Cadastre os kits que a Lalá poderá apresentar aos clientes.</p>
+    </div>
+    <span class="lala-kits-contador" id="lala-kits-contador">0 kits</span>
+  </div>
+
+  <div class="lala-kits-layout">
+
+    <form id="lala-kit-form" class="lala-kit-form" autocomplete="off">
+
+      <input type="hidden" id="lala-kit-id">
+
+      <h4 id="lala-kit-form-titulo">➕ Adicionar kit</h4>
+
+      <div class="lala-kit-campo">
+        <label for="lala-kit-nome">Nome do kit *</label>
+        <input id="lala-kit-nome" type="text" required
+               maxlength="90" placeholder="Ex.: Kit Básico">
+      </div>
+
+      <div class="lala-kit-dupla">
+        <div class="lala-kit-campo">
+          <label for="lala-kit-categoria">Categoria *</label>
+          <select id="lala-kit-categoria" required>
+            <option value="Pegue e Monte">Pegue e Monte</option>
+            <option value="Festa na Mesa">Festa na Mesa</option>
+            <option value="Decoração completa">Decoração completa</option>
+            <option value="Outro">Outro</option>
+          </select>
+        </div>
+
+        <div class="lala-kit-campo">
+          <label for="lala-kit-preco">Preço (R$) *</label>
+          <input id="lala-kit-preco" type="number"
+                 min="0" step="0.01" required placeholder="99.99">
+        </div>
+      </div>
+
+      <div class="lala-kit-campo">
+        <label for="lala-kit-descricao">Descrição para a Lalá</label>
+        <textarea id="lala-kit-descricao" rows="3"
+                  maxlength="1200"
+                  placeholder="Explique o que acompanha o kit."></textarea>
+      </div>
+
+      <div class="lala-kit-campo">
+        <label for="lala-kit-temas">Temas ou observações</label>
+        <input id="lala-kit-temas" type="text"
+               maxlength="500" placeholder="Barbie, Stitch, Safari">
+        <small>Separe os temas por vírgula.</small>
+      </div>
+
+      <div class="lala-kit-campo">
+        <label for="lala-kit-imagem">Foto do kit</label>
+        <input id="lala-kit-imagem" type="file" accept="image/*">
+        <div id="lala-kit-imagem-preview"
+             class="lala-kit-imagem-preview" hidden></div>
+      </div>
+
+      <div class="lala-kit-campo">
+        <label>Itens do estoque que compõem o kit</label>
+        <input id="lala-kit-busca-estoque" type="search"
+               placeholder="Buscar peça ou tema...">
+        <div id="lala-kit-itens-estoque"
+             class="lala-kit-itens-estoque">
+          <p>Carregando itens do estoque...</p>
+        </div>
+        <small>A seleção não altera as quantidades do estoque.</small>
+      </div>
+
+      <label class="lala-kit-ativo">
+        <input id="lala-kit-ativo" type="checkbox" checked>
+        <span>
+          <strong>Kit ativo para a Lalá</strong>
+          <small>Se desativado, não deverá ser oferecido pela assistente.</small>
+        </span>
+      </label>
+
+      <div class="lala-kit-acoes">
+        <button type="submit" class="btn btn-primary"
+                id="lala-kit-salvar">💾 Salvar kit</button>
+        <button type="button" class="btn btn-outline"
+                id="lala-kit-cancelar" hidden>Cancelar edição</button>
+      </div>
+
+      <p id="lala-kit-status" class="lala-kit-status"
+         role="status" aria-live="polite"></p>
+
+    </form>
+
+    <div class="lala-kits-lista-painel">
+      <div class="lala-kits-lista-topo">
+        <h4>📦 Kits cadastrados</h4>
+        <input id="lala-kit-filtro" type="search"
+               placeholder="Buscar kit...">
+      </div>
+
+      <div id="lala-kits-lista" class="lala-kits-lista">
+        <p class="lala-kits-vazio">Os kits aparecerão aqui.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+        
         <!-- EDITOR DOS TREINAMENTOS -->
         <div id="tp-lala-editor" hidden>
 
