@@ -2479,3 +2479,50 @@ h4 { color: var(--primary-dark); font-size: 15px; font-weight: 600; }
     grid-template-columns: 1fr !important;
   }
 }
+/* =====================================
+   LALÁ — CONTROLE DO TAMANHO DAS FOTOS
+===================================== */
+
+/* Fotos dos itens do estoque */
+#tp-lala-catalogo-kits .lala-kit-itens-estoque img {
+  display: block !important;
+  width: 42px !important;
+  height: 42px !important;
+  min-width: 42px !important;
+  max-width: 42px !important;
+  min-height: 42px !important;
+  max-height: 42px !important;
+  object-fit: cover !important;
+  border-radius: 7px !important;
+  flex-shrink: 0 !important;
+}
+
+/* Foto do kit no formulário */
+#tp-lala-catalogo-kits .lala-kit-imagem-preview img {
+  display: block !important;
+  width: 110px !important;
+  height: 90px !important;
+  max-width: 110px !important;
+  max-height: 90px !important;
+  object-fit: cover !important;
+}
+
+/* Fotos dos kits cadastrados */
+#tp-lala-catalogo-kits .lala-kit-card > img {
+  display: block !important;
+  width: 64px !important;
+  height: 64px !important;
+  min-width: 64px !important;
+  max-width: 64px !important;
+  min-height: 64px !important;
+  max-height: 64px !important;
+  object-fit: cover !important;
+  border-radius: 8px !important;
+}
+
+/* Limita a área de seleção do estoque */
+#tp-lala-catalogo-kits .lala-kit-itens-estoque {
+  max-height: 220px !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+}
