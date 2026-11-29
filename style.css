@@ -2425,3 +2425,57 @@ h4 { color: var(--primary-dark); font-size: 15px; font-weight: 600; }
 
   </div>
 </section>
+/* AJUSTE VISUAL DO FORMULÁRIO DA LALÁ */
+
+.lala-kit-form .lala-kit-campo {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 7px !important;
+  margin-bottom: 16px !important;
+}
+
+.lala-kit-form .lala-kit-campo label {
+  display: block !important;
+  font-weight: 600 !important;
+  font-size: 13px !important;
+}
+
+.lala-kit-form .lala-kit-campo input,
+.lala-kit-form .lala-kit-campo select,
+.lala-kit-form .lala-kit-campo textarea {
+  display: block !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  padding: 11px 13px !important;
+  border: 1px solid #e4d5dc !important;
+  border-radius: 9px !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 13px !important;
+  background: #fff !important;
+}
+
+.lala-kit-form .lala-kit-campo textarea {
+  min-height: 90px !important;
+}
+
+.lala-kit-dupla {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 12px !important;
+}
+
+.lala-kit-form {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.lala-kit-form * {
+  box-sizing: border-box;
+}
+
+@media (max-width: 500px) {
+  .lala-kit-dupla {
+    grid-template-columns: 1fr !important;
+  }
+}
