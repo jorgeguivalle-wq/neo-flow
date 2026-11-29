@@ -2526,3 +2526,149 @@ h4 { color: var(--primary-dark); font-size: 15px; font-weight: 600; }
   overflow-y: auto !important;
   overflow-x: hidden !important;
 }
+/* =========================================
+   LALÁ — ACABAMENTO DA SELEÇÃO DE ESTOQUE
+========================================= */
+
+/* Caixa de seleção das peças */
+#tp-lala-catalogo-kits .lala-kit-itens-estoque {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 5px !important;
+  max-height: 250px !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  padding: 9px !important;
+  background: #fff9fb !important;
+  border: 1px solid #eedce3 !important;
+  border-radius: 12px !important;
+}
+
+/* Peças que possuem foto */
+#tp-lala-catalogo-kits .lala-kit-estoque-item:has(img) {
+  display: grid !important;
+  grid-template-columns: 20px 44px minmax(0, 1fr) !important;
+  align-items: center !important;
+  justify-content: initial !important;
+  gap: 11px !important;
+  width: 100% !important;
+  min-height: 58px !important;
+  padding: 7px 9px !important;
+  margin: 0 !important;
+  background: #fff !important;
+  border: 1px solid #f1e5ea !important;
+  border-radius: 9px !important;
+  cursor: pointer !important;
+  transition: .2s ease !important;
+}
+
+#tp-lala-catalogo-kits .lala-kit-estoque-item:has(img):hover {
+  background: #fff0f5 !important;
+  border-color: #d9aabb !important;
+}
+
+/* Peças sem foto */
+#tp-lala-catalogo-kits .lala-kit-estoque-item:not(:has(img)) {
+  display: grid !important;
+  grid-template-columns: 20px minmax(0, 1fr) !important;
+  align-items: center !important;
+  gap: 11px !important;
+  width: 100% !important;
+  min-height: 45px !important;
+  padding: 7px 9px !important;
+  margin: 0 !important;
+  background: #fff !important;
+  border: 1px solid #f1e5ea !important;
+  border-radius: 9px !important;
+}
+
+/* Checkbox */
+#tp-lala-catalogo-kits .lala-kit-estoque-item input {
+  width: 17px !important;
+  height: 17px !important;
+  margin: 0 !important;
+  accent-color: #a3536a !important;
+  cursor: pointer !important;
+}
+
+/* Miniaturas */
+#tp-lala-catalogo-kits .lala-kit-estoque-item img {
+  width: 44px !important;
+  height: 44px !important;
+  min-width: 44px !important;
+  max-width: 44px !important;
+  object-fit: cover !important;
+  border-radius: 8px !important;
+}
+
+/* Nome das peças */
+#tp-lala-catalogo-kits .lala-kit-estoque-item span {
+  display: block !important;
+  min-width: 0 !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+  color: #344054 !important;
+  overflow-wrap: anywhere !important;
+}
+
+/* Aviso abaixo da seleção */
+#tp-lala-catalogo-kits .lala-kit-campo > small {
+  display: block !important;
+  margin-top: 5px !important;
+  color: #85808a !important;
+  font-size: 11px !important;
+}
+
+/* Caixa de kit ativo */
+#tp-lala-catalogo-kits .lala-kit-ativo {
+  display: flex !important;
+  align-items: center !important;
+  gap: 11px !important;
+  padding: 14px !important;
+  border: 1px solid #ead5dd !important;
+  background: #fff7fa !important;
+  border-radius: 11px !important;
+  margin: 15px 0 !important;
+}
+
+#tp-lala-catalogo-kits .lala-kit-ativo input {
+  width: 18px !important;
+  height: 18px !important;
+  flex-shrink: 0 !important;
+  accent-color: #a3536a !important;
+}
+
+/* Botões */
+#tp-lala-catalogo-kits .lala-kit-acoes button {
+  min-height: 45px !important;
+  border-radius: 10px !important;
+  font-weight: 700 !important;
+  letter-spacing: .2px !important;
+  transition: .2s ease !important;
+}
+
+#tp-lala-catalogo-kits #lala-kit-salvar {
+  background: #a3536a !important;
+  box-shadow: 0 4px 12px rgba(163,83,106,.18) !important;
+}
+
+#tp-lala-catalogo-kits #lala-kit-salvar:hover {
+  background: #8e435a !important;
+  transform: translateY(-1px);
+}
+
+/* Rolagem mais discreta */
+#tp-lala-catalogo-kits .lala-kit-itens-estoque::-webkit-scrollbar {
+  width: 7px;
+}
+
+#tp-lala-catalogo-kits .lala-kit-itens-estoque::-webkit-scrollbar-thumb {
+  background: #d8aab9;
+  border-radius: 10px;
+}
+
+#tp-lala-catalogo-kits .lala-kit-itens-estoque::-webkit-scrollbar-track {
+  background: #fbedf2;
+  border-radius: 10px;
+}
